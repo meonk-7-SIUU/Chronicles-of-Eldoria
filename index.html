@@ -26,6 +26,7 @@
             <button id="btn-continue" class="btn btn-secondary btn-lg">LANJUTKAN (SAVE)</button>
             <button id="btn-howto" class="btn btn-ghost btn-lg">KONTROL &amp; PANDUAN</button>
             <button id="btn-settings" class="btn btn-ghost btn-lg">PENGATURAN</button>
+            <button id="btn-title-fs" class="btn btn-ghost btn-lg">⛶ LAYAR PENUH</button>
           </div>
         </div>
         <div class="title-foot">Gunakan WASD / Panah + E untuk Interaksi • Mendukung Layar Sentuh</div>
@@ -60,6 +61,7 @@
               <button id="btn-hud-quest" class="btn btn-xs btn-secondary">Misi (Q)</button>
               <button id="btn-hud-party" class="btn btn-xs btn-secondary">Party/Tas (I)</button>
               <button id="btn-hud-menu" class="btn btn-xs btn-ghost">Menu</button>
+              <button id="btn-hud-fs" class="btn btn-xs btn-ghost" title="Layar Penuh (F)">⛶</button>
             </div>
           </div>
         </div>
@@ -97,7 +99,10 @@
       <section id="screen-battle" class="screen">
         <div class="battle-header">
           <div id="battle-zone-label">Pertempuran!</div>
-          <div id="battle-turn-label" class="turn-pill">Giliran: Kael</div>
+          <div style="display:flex;align-items:center;gap:6px">
+            <div id="battle-turn-label" class="turn-pill">Giliran: Kael</div>
+            <button id="btn-battle-fs" class="btn btn-xs btn-ghost" title="Layar Penuh (F)">⛶</button>
+          </div>
         </div>
 
         <div class="battle-stage">

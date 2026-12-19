@@ -34,9 +34,16 @@ html, body {
 #app {
   width: 100vw;
   height: 100vh;
+  background: #05070d;
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+#app:fullscreen #stage,
+#app:-webkit-full-screen #stage {
+  border-radius: 0;
+  border-color: #1e293b;
 }
 
 #stage {
