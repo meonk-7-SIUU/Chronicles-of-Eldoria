@@ -1,3 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Eldoria: Chronicles of the Cursed Cavern</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="stage">
+      <!-- TITLE SCREEN -->
+      <section id="screen-title" class="screen active">
+        <div class="title-panel">
+          <div class="title-left">
+            <div class="title-badge">2D PIXEL OPEN-WORLD RPG</div>
+            <h1 class="game-title">CHRONICLES OF<br><span>ELDORIA</span></h1>
+            <p class="game-sub">Kael, Bram, Lyra &amp; Vex — Ekspedisi Gua Terkutuk</p>
+            <p class="game-desc">
+              Pemuda desa biasa melangkah ke Guild Petualang, membentuk tim bersama Tank, Mage, dan Rogue demi menembus Gua Terkutuk dan menumbangkan Raja Iblis Dunia Bawah.
+            </p>
+            <div class="title-preview" id="title-party-preview"></div>
+          </div>
+          <div class="title-right">
+            <button id="btn-new-game" class="btn btn-primary btn-lg">MULAI PETUALANGAN</button>
             <button id="btn-continue" class="btn btn-secondary btn-lg">LANJUTKAN (SAVE)</button>
             <button id="btn-howto" class="btn btn-ghost btn-lg">KONTROL &amp; PANDUAN</button>
             <button id="btn-settings" class="btn btn-ghost btn-lg">PENGATURAN</button>
@@ -88,3 +113,33 @@
           <div class="battle-party-status" id="battle-party-status"></div>
           <div class="battle-command-panel">
             <div class="battle-log" id="battle-log">Pilih aksi untuk menyerang!</div>
+            <div class="battle-actions" id="battle-actions"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODAL OVERLAY -->
+      <div id="modal-overlay" class="modal-overlay hidden">
+        <div class="modal-box">
+          <div class="modal-head">
+            <h3 id="modal-title">Menu</h3>
+            <button id="modal-close-x" class="btn btn-xs btn-ghost">✕</button>
+          </div>
+          <div id="modal-body" class="modal-body"></div>
+          <div id="modal-actions" class="modal-actions"></div>
+        </div>
+      </div>
+
+      <!-- PORTRAIT WARNING -->
+      <div class="rotate-hint">
+        Putar perangkat ke posisi <strong>Landscape</strong> untuk memainkan Eldoria RPG.
+      </div>
+    </div>
+  </div>
+
+  <script defer src="audio.js"></script>
+  <script defer src="sprites.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="game.js"></script>
+</body>
+</html>
